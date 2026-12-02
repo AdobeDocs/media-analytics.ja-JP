@@ -17,10 +17,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # コンテンツセグメント
@@ -44,4 +44,4 @@ ht-degree: 6%
 
 ## ディメンション項目
 
-各項目は、セッション中に表示される再生ヘッド値をカバーする文字列範囲です（例：`[0-5]`、`[5-10]`、`[10-15]`）。 粒度は5分で決まります。
+各項目は、再生セッション中に表示される再生ヘッドの最小値と最大値の境界を持つ文字列範囲です。
