@@ -17,15 +17,15 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # コンテンツセグメント
 
-**コンテンツセグメント** ディメンションは、セッション中に表示された再生ヘッドの範囲を分単位でレポートします（例：`[0-5]`、分単位は0 ～ 5です）。 バックエンドは、再生中に報告された最小および最大の再生ヘッド値からセグメントを計算します。 [&#x200B; コンテンツセグメントビュー](/help/reporting/metrics/content-segment-views.md)指標と組み合わせて使用すると、長文コンテンツの視聴者が実際に使用している部分を分析できます。
+**コンテンツセグメント** ディメンションは、セッション中に表示された再生ヘッドの範囲を分単位でレポートします（例：`[0-5]`、分単位は0 ～ 5です）。 バックエンドは、再生中に報告された最小および最大の再生ヘッド値からセグメントを計算します。 [ コンテンツセグメントビュー](/help/reporting/metrics/content-segment-views.md)指標と組み合わせて使用すると、長文コンテンツの視聴者が実際に使用している部分を分析できます。
 
 ## このディメンションの入力方法
 
@@ -34,7 +34,7 @@ ht-degree: 6%
 | レポートシステム | ソース |
 | --- | --- |
 | Adobe Analytics | [[!UICONTROL Media Core]](/help/reporting/setup/analytics-reporting.md)が有効になっている場合、コンテキストデータ `a.media.segment`から自動的に収集されます。 |
-| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/ja/docs/experience-platform/xdm/data-types/session-details-reporting) |
+| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/data-types/session-details-reporting) |
 | データフィード | `videosegment`, `post_videosegment` |
 | Audience Manager | `c_contextdata.a.media.segment` |
 
@@ -44,4 +44,4 @@ ht-degree: 6%
 
 ## ディメンション項目
 
-各項目は、セッション中に表示される再生ヘッド値をカバーする文字列範囲です（例：`[0-5]`、`[5-10]`、`[10-15]`）。 粒度は5分で決まります。
+各項目は、再生セッション中に表示される再生ヘッドの最小値と最大値の境界を持つ文字列範囲です。
